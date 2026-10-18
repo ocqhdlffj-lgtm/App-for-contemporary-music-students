@@ -2,7 +2,7 @@
 // 정본은 data/schools/*.json 입니다.
 window.PM = window.PM || {};
 window.PM.SNAPSHOT = {
-  "dataVersion": "2026-10-09",
+  "dataVersion": "2026-10-19",
   "schools": [
 {
   "id": "anyang-univ",
@@ -1956,6 +1956,34 @@ window.PM.SNAPSHOT = {
         "level": "확인됨",
         "checkedAt": "2026-09-17",
         "source": "https://ipsi.dsu.ac.kr/_Data/PDFData/389600dcc5e57d0885287e1ae17c9bda.pdf"
+      }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "정시 다군 수능위주 일반전형 (수시 미충원 인원 선발)",
+      "majors": ["연기", "댄스", "보컬", "연주(악기)"],
+      "quota": { "뮤지컬·실용음악학과": 0 },
+      "schedule": {
+        "apply": ["2027-01-04", "2027-01-07"],
+        "practical": [],
+        "announce": "2027-01-22"
+      },
+      "ratio": { "수능": 80, "학생부": 20 },
+      "practical": {
+        "songCount": null,
+        "songType": null,
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": null,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 동신대 정시모집요강(가·다군, 18쪽, p.1·2·4·10) 기준. 사회문화대학(예체능) 뮤지컬·실용음악학과는 정시 모집인원표에서 다군 일반전형 정원내 칸이 '-'(고정 정원 없음)이며 수시 미충원 인원 발생 시에만 선발(정시 모집인원은 수시 등록 결과에 따라 변경, 홈페이지 공지) — 그래서 quota는 0으로 기재. 실기고사 없음(수능+학생부). 다군 전형방법: 수능 80% + 학생부 20%(교과성적 16% + 출결 4%), 1,000점 만점 환산. 수능 영역별 반영비율(다군 전 모집단위): 국어 25 / 수학 25 / 영어 20 / 탐구 20(과학·사회·직업 중 상위 1과목) / 한국사 10, 영어·한국사는 등급 환산점수(1등급 100~9등급 20), 수학 미적분/기하 선택자 백분위 5% 가산. 일정: 원서접수 2027-01-04(월)~01-07(목) 18:00, 서류제출 01-15(금), 최초 합격자 발표 01-22(금) 예정, 등록 02-10~02-12, 충원 합격 마감 02-17, 충원 등록 마감 02-18. 동점자: 수능총점→국어→수학→영어→탐구→한국사→학생부 교과 산출성적. 수능최저학력기준 유무는 확인하지 않아 minCsat 생략. 별도로 성인학습자전형(정원내외)의 '실용음악학과'(미래라이프대학)는 다른 모집단위이므로 제외."
+      },
+      "competition": [],
+      "verification": {
+        "level": "부분확인",
+        "checkedAt": "2026-10-19",
+        "source": "https://ipsi.dsu.ac.kr/_Data/PDFData/63ee5319f8cd5d1841872b7b0502fe58.pdf"
       }
     }
   ],
@@ -3930,6 +3958,111 @@ window.PM.SNAPSHOT = {
 }
 ,
 {
+  "id": "kangseo",
+  "name": "강서대학교",
+  "type": "4년제",
+  "region": "서울",
+  "deptName": "실용음악학과",
+  "admissionsUrl": "https://entrance.gangseo.ac.kr",
+  "guideUrl": "https://entrance.gangseo.ac.kr/kcui/homeService?menuCode=MC0806",
+  "tracks": [
+    {
+      "id": "susi-general",
+      "season": "수시",
+      "name": "수시 실기·실적위주 일반학생전형",
+      "majors": ["보컬", "건반", "베이스", "드럼", "기타", "작곡"],
+      "quota": { "보컬": 9, "건반": 2, "베이스": 2, "드럼": 2, "기타": 2, "작곡": 6 },
+      "schedule": {
+        "apply": ["2026-09-07", "2026-09-11"],
+        "practical": ["2026-10-17"],
+        "announce": "2026-11-13"
+      },
+      "ratio": { "실기": 80, "학생부교과": 20 },
+      "minCsat": null,
+      "practical": {
+        "songCount": 1,
+        "songType": "자유곡",
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": 2,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 수시 신입생 모집요강 p.9~10 기준. 보컬: 자유곡 1곡 가창(장르·스타일 제한 없음, 자작곡 가능). 기악(건반·베이스·드럼·기타): 자유곡 1곡 연주(자작곡 가능). 작곡: ①자유곡 1곡 연주 ②자작곡 1곡(mp3, 미디 작업물 또는 연주녹음파일) 사전제출 및 질의응답 중 택1. 자유곡 연주는 암보 원칙, 기타·베이스는 본인 이펙터 사용 가능, 드럼은 본인 페달 사용 가능, 반주용 MR 및 악보는 원서접수 후 사전제출(제출 마감 2026-10-13 23:59), 반주자는 수험생이 동반, 시험시간 2분 내외, 심사위원 3인·수험생 1인. 세부전공 결원 시 건반→베이스→드럼→기타 순으로 이월. 최저학력기준 없음. 실기 2026-10-17(토): 기악·작곡 오전, 보컬 오후. 최초합격자 발표 2026-11-13 14:00, 등록 2026-12-21~12-23. 동점자: 실기→영어→국어→수학 교과. 사회통합전형 2명은 별도 트랙."
+      },
+      "competition": [],
+      "verification": {
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://entrance.gangseo.ac.kr/kcui/homeService?menuCode=MC0806 (2027학년도 수시 신입생 모집요강 PDF) ; 실기 일시 공지 https://entrance.gangseo.ac.kr/kcui/boardView?menuCode=MC0801&boardNum=1554"
+      }
+    },
+    {
+      "id": "susi-social",
+      "season": "수시",
+      "name": "수시 실기·실적위주 사회통합전형",
+      "majors": ["보컬", "건반", "베이스", "드럼", "기타", "작곡"],
+      "quota": { "전체": 2 },
+      "schedule": {
+        "apply": ["2026-09-07", "2026-09-11"],
+        "practical": ["2026-10-17"],
+        "announce": "2026-11-13"
+      },
+      "ratio": { "실기": 80, "학생부교과": 20 },
+      "minCsat": null,
+      "practical": {
+        "songCount": 1,
+        "songType": "자유곡",
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": 2,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 수시 신입생 모집요강 p.14~15 기준. 사회통합 대상자(국가보훈 교육지원 대상자 또는 아동복지시설·가정위탁 등 자립지원 대상자) 대상, 보컬·기악·작곡 통합 2명(세부전공별 인원 미구분). 실기 내용은 일반학생전형과 동일(보컬 자유곡 1곡, 기악 자유곡 1곡, 작곡 자유곡 1곡 연주 또는 자작곡 mp3 제출+질의응답, 2분 내외). 최저학력기준 없음."
+      },
+      "competition": [],
+      "verification": {
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://entrance.gangseo.ac.kr/kcui/homeService?menuCode=MC0806 (2027학년도 수시 신입생 모집요강 PDF)"
+      }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "정시 다군 실기·실적위주 일반학생전형",
+      "majors": ["보컬", "건반", "베이스", "드럼", "기타", "작곡"],
+      "quota": { "전체": 5 },
+      "schedule": {
+        "apply": ["2027-01-04", "2027-01-07"],
+        "practical": ["2027-01-26"],
+        "announce": "2027-02-05"
+      },
+      "ratio": { "실기": 80, "학생부교과": 20 },
+      "practical": {
+        "songCount": 1,
+        "songType": "자유곡",
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": 2,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 정시 모집요강 p.12~19 기준. 정시 모집인원 5명(세부전공 미구분, 수시 이월에 따라 2026-12-23 변동 공지 예정). 수능 미반영(실기 80+학생부교과 20). 학생부 반영: 국어/수학 중 택1+영어+사회(한국사 포함)/과학 중 택1, 각 상위등급 3과목(총 9과목). 실기 내용은 수시와 동일(보컬 자유곡 1곡, 기악 자유곡 1곡, 작곡 자유곡 1곡 연주 또는 자작곡 mp3 제출, 2분 내외, MR·악보 원서접수 후 사전제출). 실기 2027-01-26(화), 합격자 발표 2027-02-05 14:00, 등록 2027-02-10~02-12. 정시 최저학력기준 언급은 확인하지 못함."
+      },
+      "competition": [],
+      "verification": {
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://entrance.gangseo.ac.kr/kcui/homeService?menuCode=MC0806 (2027학년도 정시 모집요강 PDF)"
+      }
+    }
+  ],
+  "prepPoints": [
+    "자유곡 1곡(2분 내외)만 평가 — 지정곡 없음, 암보 원칙",
+    "실기 80% + 학생부교과 20%, 수시 수능최저 없음",
+    "MR·악보·작곡 자작곡 mp3는 원서접수 후 지정 기한까지 사전제출 필수",
+    "수시 실기는 2026-10-17 단일 일자(기악·작곡 오전, 보컬 오후)로 이미 지남 — 정시 다군 5명(2027-01-26)이 남은 기회",
+    "정시 모집인원은 수시 이월에 따라 2026-12-23 변동 공지"
+  ]
+}
+,
+{
   "id": "kbsu",
   "name": "경북과학대학교",
   "type": "전문대",
@@ -4359,29 +4492,29 @@ window.PM.SNAPSHOT = {
     {
       "id": "jeongsi",
       "season": "정시",
-      "name": "정시모집 (정시 모집요강 미게시 — 수시요강 모집시기별 인원 기준)",
-      "majors": [],
+      "name": "정시 다군 실기위주 일반학생전형",
+      "majors": ["보컬", "싱어송라이터/작곡/MIDI", "기악"],
       "quota": { "실용음악학과": 4 },
       "schedule": {
-        "apply": null,
-        "practical": [],
-        "announce": null
+        "apply": ["2027-01-04", "2027-01-07"],
+        "practical": ["2027-01-26"],
+        "announce": "2027-02-05"
       },
-      "ratio": null,
+      "ratio": { "실기": 100 },
       "practical": {
-        "songCount": null,
+        "songCount": 1,
         "songType": null,
         "designatedSongs": [],
         "accompaniment": null,
         "durationMin": null,
         "sheetMusicRequired": null,
-        "notes": "2027학년도 나사렛대 정시모집요강은 아직 미게시(입학처 ipsi.kornu.ac.kr은 2026-10-08 기준 수시 공지만 노출). 모집인원은 2027학년도 수시모집요강 p.17 '2027학년도 모집인원' 표의 모집시기별(수시 26 / 정시 4, 정원내 합계 30)에서 확인한 값이며 최종 모집인원은 변경될 수 있다고 명시됨. 정시 전형명·일정·반영비율·실기 종목은 미확인(정시 요강 게시 후 확인 필요)이라 null/빈값 처리."
+        "notes": "2027학년도 나사렛대 정시모집요강(전형 요약 p.13, 정시 모집인원 총괄표 p.15, 전형일정 p.16, 다군 실기위주 일반학생전형 p.28, 면접 및 실기고사 p.37) 기준. 다군 실기위주 일반학생전형 실용음악학과 4명(수시 이월 반영 등으로 변경 가능, 접수 전 최종 모집요강 확인), 반영비율 학생부 0·면접 0·실기 100%(1000/0), 수능·학생부 미반영. 원서접수 2027-01-04(월)~01-07(목), 실기고사 2027-01-26(화)(지원자 많을 경우 1/26~27 2일간 진행 가능, 고사 순서는 무작위·변경 불가), 최초합격 2027-02-05(금), 등록 02-10~02-12, 충원 등록 마감 02-18. 종목: 보컬(자유곡 암보 1곡, 가요/Pop/Jazz/뮤지컬/자작곡 가능, 악보 제출 안 함, 본인 또는 심사위원 요청 시 후렴 부분부터, 전주 길게 금지, 반주는 본인 직접 연주 또는 반주자 1인 동반 또는 무반주, 마이크는 고사장 마이크 사용·본인 마이크 불가), 싱어송라이터/작곡/MIDI(자작곡 1곡, 코드/리듬 초견·Blues·Scale 등 추가 요구 가능, 싱어송라이터는 본인 연주·노래(가사 포함 악보 5부 제출), 작곡은 동반자(2인까지) 연주 및 악보 사본 5부 제출(암보 시 불필요), MIDI는 포트폴리오 지참 가능(5부)), 기악(Piano/Synthesizer/Drum/Bass/Guitar/Horns/String/Percussion: 자유곡 암보 1곡, 악보 불필요, 코드/리듬 초견·Blues·Scale 등 추가 요구 가능, 피아노·드럼·신디사이저·템버린 이외 악기는 본인 지참, 드럼은 본인 스네어·페달 가능, 기타·베이스 본인 이펙터 가능, 연주(반주자) 2인까지). MR·포트폴리오 음원은 Audio CD/USB(MP3 또는 WAV)로 지참(스마트폰 저장 음원 불가), 반주용 MR 등이 재생되지 않으면 무반주 진행. 종목별로 곡 수·악보 제출 규정이 달라 songType/accompaniment/sheetMusicRequired는 단일값 없이 null, 고사 시간(분)은 요강에 명시 없음. 평가요소: 연주자세·이해도·곡 완성도·음정·박자. 실기 평가위원 모두에게 50점 미만을 받으면 예비번호 없이 불합격. 수능최저학력기준 관련 기재는 확인하지 않아 minCsat 생략. 이전 기록(수시요강 기반 부분확인)을 정시 요강으로 대체함."
       },
       "competition": [],
       "verification": {
-        "level": "부분확인",
-        "checkedAt": "2026-10-08",
-        "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://ipsi.kornu.ac.kr/pdfviewer/ipsi/4/fileDown1/fileDownload.do (입학처 https://ipsi.kornu.ac.kr/ipsi/3128/subview.do 정시 모집요강 게시판, 2027학년도 나사렛대학교 정시 모집요강 PDF 49쪽)"
       }
     }
   ],
@@ -6015,6 +6148,82 @@ window.PM.SNAPSHOT = {
     "실기 반영비율이 80%로 매우 높아 실기 준비가 당락의 핵심",
     "보컬/기악 모두 자유곡 1곡, 실기시간 2분 이내로 짧아 곡 편집이 중요",
     "대학수학능력시험 성적은 반영하지 않음"
+  ]
+}
+,
+{
+  "id": "shinhan",
+  "name": "신한대학교",
+  "type": "4년제",
+  "region": "경기",
+  "deptName": "K-POP학과",
+  "admissionsUrl": "https://ipsi.shinhan.ac.kr",
+  "guideUrl": "https://ipsi.shinhan.ac.kr/adm/info.do?cateId=1&bbsId=BBSMSTR_000000000051&relateImagePath=svis_1",
+  "tracks": [
+    {
+      "id": "susi-silgi",
+      "season": "수시",
+      "name": "수시 실기우수자전형 K-POP학과",
+      "majors": ["보컬", "댄스", "기악", "뮤직프로듀싱"],
+      "quota": { "전체": 15 },
+      "schedule": {
+        "apply": ["2026-09-07", "2026-09-11"],
+        "practical": ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30"],
+        "announce": "2026-11-16"
+      },
+      "ratio": { "실기": 80, "학생부교과": 20 },
+      "minCsat": null,
+      "practical": {
+        "songCount": 1,
+        "songType": "자유곡",
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": 2,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 수시모집요강 p.14·16·18·42~43·46 기준. K-POP학과는 보컬/댄스/기악/뮤직프로듀싱 4개 종목 통합선발(총 15명, 종목별 인원 미구분, 의정부 캠퍼스). 보컬: 주어진 시간 내 자유곡 1곡(2분 이내). 댄스: 자유댄스 1작품(2분 이내, 복장 자유). 기악: 기타·드럼·건반악기 중 택1, 자유곡 1작품(2분 이내). 뮤직프로듀싱: 제출한 자유곡 1작품+제출 실기과제 질의응답(2분 이내). 음원은 진학어플라이에 사전 업로드(MP3, 20MB 미만 1개, 2026-09-14~10-23 17:00, 기악은 선택), 보컬은 직접반주·MR·반주자 동반 가능, 심사위원 3~5인. 종목별 반주 조건이 달라 accompaniment는 null. 실기고사 2026-10-26(월)~10-30(금) 중 개인별 일정은 입학홈페이지 공지. 합격자 발표는 2차(실기위주) 2026-11-16~11-17 예정이라 시작일로 표기. 수능 최저등급 기준 없음(요강 p.43). 학생부 교과: 국어·영어·수학·사회·과학·한국사 우수 10과목(또는 석차등급 8과목+진로선택 2과목). 실기 일정 10/26~10/30은 공식 요강에서 확인."
+      },
+      "competition": [],
+      "verification": {
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://ipsi.shinhan.ac.kr/adm/FileDown.do?atchFileId=FILE_000000000000070&fileSn=1 (2027학년도 수시모집요강 PDF, 입학처 수시모집 > 모집요강)"
+      }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "정시 나군 실기우수자전형 K-POP학과",
+      "majors": ["보컬", "댄스", "기악", "뮤직프로듀싱"],
+      "quota": { "전체": 2 },
+      "schedule": {
+        "apply": ["2027-01-04", "2027-01-07"],
+        "practical": ["2027-01-19", "2027-01-20", "2027-01-21", "2027-01-22"],
+        "announce": "2027-02-02"
+      },
+      "ratio": { "실기": 80, "수능": 20 },
+      "practical": {
+        "songCount": 1,
+        "songType": "자유곡",
+        "designatedSongs": [],
+        "accompaniment": null,
+        "durationMin": 2,
+        "sheetMusicRequired": null,
+        "notes": "2027학년도 정시모집요강 p.13·15·17·19·32 기준. 나군 실기우수자전형 K-POP학과 2명(정원내). 반영: 실기 80%+수능 20%(수능 우수영역 2개 각 50%, 단 한국사영역 및 탐구영역은 2개 영역 중 1개만 반영). 실기고사 2027-01-19(화)~01-22(금), 합격자 발표 2027-02-02~02-05 예정(시작일 표기), 등록 2027-02-10~02-12. 실기 내용은 수시와 동일 유형(보컬 자유곡 1곡, 댄스 자유댄스 1작품, 기악 기타·드럼·건반 중 택1 자유곡 1작품, 뮤직프로듀싱 제출 자유곡 1작품+질의응답, 각 2분 이내), 음원 업로드 2027-01-08~01-15 17:00. 종목별 반주 조건이 달라 accompaniment는 null. 정시 최저등급 기준 언급은 확인하지 못함."
+      },
+      "competition": [],
+      "verification": {
+        "level": "확인됨",
+        "checkedAt": "2026-10-19",
+        "source": "https://ipsi.shinhan.ac.kr/adm/FileDown.do?atchFileId=FILE_000000000000080&fileSn=1 (2027학년도 정시모집요강 PDF, 입학처 정시모집 > 모집요강)"
+      }
+    }
+  ],
+  "prepPoints": [
+    "K-POP학과: 보컬·댄스·기악(기타/드럼/건반)·뮤직프로듀싱 4개 종목, 모두 2분 이내 자유곡/자유작품",
+    "수시 실기 80% + 학생부교과 20%, 수능최저 없음",
+    "음원은 진학어플라이에 사전 업로드(2026-09-14~10-23) — 보컬·댄스는 필수",
+    "수시 실기 2026-10-26~10-30, 정시 나군 실기 2027-01-19~01-22(2명)",
+    "정시는 실기 80% + 수능 20%(우수 2개 영역 각 50%)로 수능 반영이 있음"
   ]
 }
 ,
