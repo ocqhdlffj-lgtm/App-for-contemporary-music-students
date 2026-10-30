@@ -118,6 +118,60 @@
     return el('p', 'season-notice', text);
   }
 
+  // 오늘부터 days일 이내에 실기고사가 있는 전형을 날짜순으로 모아 보여준다.
+  // 날짜는 전형 하나의 schedule.practical 배열에서만 읽는다(여러 전형을 합쳐 범위로 오해하지 않도록
+  // 한 줄에 전형 하나·날짜 하나씩). today는 테스트가 주입한다.
+  function isoToday() {
+    var d = new Date();
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
+  function dayDiff(fromIso, toIso) {
+    var a = fromIso.split('-'), b = toIso.split('-');
+    return Math.round((Date.UTC(+b[0], +b[1] - 1, +b[2]) - Date.UTC(+a[0], +a[1] - 1, +a[2])) / 86400000);
+  }
+  function upcomingPractical(schools, opts) {
+    var o = opts || {};
+    var today = o.today || isoToday();
+    var days = o.days || 14;
+    var rows = [];
+    (schools || []).forEach(function (s) {
+      (s.tracks || []).forEach(function (t) {
+        var list = (t.schedule && Array.isArray(t.schedule.practical)) ? t.schedule.practical : [];
+        var valid = list.filter(function (d) { return /^\d{4}-\d{2}-\d{2}$/.test(d); });
+        // formatDates와 같은 규칙: 정확히 2개면 시작~끝 기간. 기간 중이면 오늘, 아직이면 시작일을 쓴다.
+        if (valid.length === 2 && list.length === 2) {
+          var start = valid[0] < valid[1] ? valid[0] : valid[1];
+          var end = valid[0] < valid[1] ? valid[1] : valid[0];
+          valid = end < today ? [] : [start < today ? today : start];
+        }
+        valid.forEach(function (d) {
+          var diff = dayDiff(today, d);
+          if (diff >= 0 && diff <= days) rows.push({ date: d, diff: diff, schoolId: s.id, schoolName: s.name, trackName: t.name });
+        });
+      });
+    });
+    rows.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.schoolName < b.schoolName ? -1 : 1); });
+    return rows;
+  }
+  function upcomingStrip(schools, opts) {
+    var o = opts || {};
+    var rows = upcomingPractical(schools, o);
+    if (!rows.length) return null;
+    var max = o.max || 6;
+    var box = el('div', 'upcoming');
+    box.appendChild(el('div', 'upcoming-title', '다가오는 실기고사 (' + (o.days || 14) + '일 이내)'));
+    rows.slice(0, max).forEach(function (r) {
+      var b = el('button', 'upcoming-row',
+        r.date.slice(5).replace('-', '/') + (r.diff === 0 ? ' (오늘)' : ' (D-' + r.diff + ')') + ' ' + r.schoolName + ' · ' + r.trackName);
+      b.type = 'button';
+      b.addEventListener('click', function () { if (o.onSelect) o.onSelect(r.schoolId); });
+      box.appendChild(b);
+    });
+    if (rows.length > max) box.appendChild(el('div', 'muted', '외 ' + (rows.length - max) + '건'));
+    return box;
+  }
+
   PM.ui.el = el;
   PM.ui.badge = badge;
   PM.ui.levelBadge = levelBadge;
@@ -126,4 +180,6 @@
   PM.ui.expansionNotice = expansionNotice;
   PM.ui.formatDates = formatDates;
   PM.ui.seasonNotice = seasonNotice;
+  PM.ui.upcomingPractical = upcomingPractical;
+  PM.ui.upcomingStrip = upcomingStrip;
 })(window.PM);

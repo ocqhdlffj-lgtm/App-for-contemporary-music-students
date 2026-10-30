@@ -183,3 +183,39 @@ T.test('seasonNotice: 정시 정보가 있는 학교 수를 실제 수치로 알
   T.assert(el.textContent.indexOf('3곳 중 1곳') >= 0, '실제 수치(3곳 중 1곳)가 보여야 함');
   T.assert(el.textContent.indexOf('없다는 뜻이 아니') >= 0, '정시 화면에서는 오해 방지 문구');
 });
+
+function upSchool(id, name, practical) {
+  return { id: id, name: name, tracks: [{ id: 't', name: '실기우수자', schedule: { practical: practical } }] };
+}
+
+T.test('upcomingStrip: 14일 이내 실기만 날짜순으로, 지난 날짜와 먼 날짜는 뺀다', function () {
+  var schools = [
+    upSchool('a', '가대', ['2026-11-03']),
+    upSchool('b', '나대', ['2026-10-30']),
+    upSchool('c', '다대', ['2026-10-20']),
+    upSchool('d', '라대', ['2026-12-20'])
+  ];
+  var el = PM.ui.upcomingStrip(schools, { today: '2026-10-30' });
+  var rows = el.querySelectorAll('.upcoming-row');
+  T.eq(rows.length, 2);
+  T.assert(rows[0].textContent.indexOf('나대') >= 0 && rows[0].textContent.indexOf('오늘') >= 0);
+  T.assert(rows[1].textContent.indexOf('D-4') >= 0);
+});
+
+T.test('upcomingStrip: 해당하는 실기가 없으면 null', function () {
+  T.eq(PM.ui.upcomingStrip([upSchool('a', '가대', ['2027-01-20']), upSchool('b', '나대', [])], { today: '2026-10-30' }), null);
+});
+
+T.test('upcomingStrip: 두 날짜만 있는 배열은 기간으로 보고, 기간 중이면 오늘로 센다', function () {
+  var el = PM.ui.upcomingStrip([upSchool('a', '가대', ['2026-10-26', '2026-10-31'])], { today: '2026-10-30' });
+  var rows = el.querySelectorAll('.upcoming-row');
+  T.eq(rows.length, 1);
+  T.assert(rows[0].textContent.indexOf('오늘') >= 0);
+});
+
+T.test('upcomingStrip: 행을 누르면 onSelect에 학교 id가 전달된다', function () {
+  var got = null;
+  var el = PM.ui.upcomingStrip([upSchool('a', '가대', ['2026-11-01'])], { today: '2026-10-30', onSelect: function (id) { got = id; } });
+  el.querySelector('.upcoming-row').click();
+  T.eq(got, 'a');
+});

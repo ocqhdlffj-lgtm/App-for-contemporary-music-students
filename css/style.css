@@ -158,3 +158,6 @@ nav.tabs button.active { color: var(--accent); border-bottom-color: var(--accent
 .cmp-table th, .cmp-table td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
 .cmp-table thead th { background: #f8f9fa; white-space: nowrap; }
 .cmp-name { background: none; border: none; font-weight: 700; font-size: 13px; cursor: pointer; color: var(--accent); padding: 0; }
+.upcoming { border: 1px solid var(--border, #d0d7e2); border-radius: 8px; padding: 8px 10px; margin: 6px 0 10px; }
+.upcoming-title { font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+.upcoming-row { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 4px 0; font-size: 13px; cursor: pointer; color: inherit; }

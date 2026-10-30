@@ -23,6 +23,9 @@
       listHost.appendChild(PM.ui.seasonNotice(state.schools, season));
     }
 
+    var upcoming = PM.ui.upcomingStrip(shown, { onSelect: renderDetail });
+    if (upcoming) listHost.appendChild(upcoming);
+
     listHost.appendChild(PM.ui.list.render(shown, {
       major: c.major || '',
       onSelect: renderDetail
