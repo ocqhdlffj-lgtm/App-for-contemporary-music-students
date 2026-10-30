@@ -213,9 +213,57 @@ T.test('upcomingStrip: 두 날짜만 있는 배열은 기간으로 보고, 기�
   T.assert(rows[0].textContent.indexOf('오늘') >= 0);
 });
 
-T.test('upcomingStrip: 행을 누르면 onSelect에 학교 id가 전달된다', function () {
+T.test('upcomingStrip: 줄을 누르면 세부 정보가 열리고, 값이 없는 항목은 미확인으로 적는다', function () {
+  var el = PM.ui.upcomingStrip([upSchool('a', '가대', ['2026-11-01'])], { today: '2026-10-30' });
+  var row = el.querySelector('.upcoming-row');
+  var detail = el.querySelector('.upcoming-detail');
+  T.assert(detail.hidden, '처음엔 접혀 있어야 함');
+  row.click();
+  T.assert(!detail.hidden, '누르면 펼쳐져야 함');
+  T.assert(detail.textContent.indexOf('수능최저') >= 0 && detail.textContent.indexOf('미확인') >= 0);
+  T.assert(detail.textContent.indexOf('0곡') < 0, '없는 값을 지어내지 않음');
+});
+
+T.test('upcomingStrip: 실제 값이 있으면 실기 방식·반영비율·수능최저·발표일을 보여준다', function () {
+  var s = upSchool('a', '가대', ['2026-11-01']);
+  s.tracks[0].practical = { songCount: 1, songType: '자유곡', durationMin: 3, accompaniment: 'MR 가능' };
+  s.tracks[0].ratio = { 실기: 80, 학생부: 20 };
+  s.tracks[0].minCsat = null;
+  s.tracks[0].schedule.announce = '2026-11-27';
+  s.tracks[0].verification = { level: '확인됨' };
+  var el = PM.ui.upcomingStrip([s], { today: '2026-10-30' });
+  var txt = el.textContent;
+  T.assert(txt.indexOf('1곡 · 자유곡 · 3분 이내 · MR 가능') >= 0);
+  T.assert(txt.indexOf('실기 80% · 학생부 20%') >= 0);
+  T.assert(txt.indexOf('수능최저없음') >= 0);
+  T.assert(txt.indexOf('합격자 발표 2026-11-27') >= 0);
+  T.assert(el.querySelector('.badge.level-확인됨'));
+});
+
+T.test('upcomingStrip: 기간형 실기는 실기 기간 문구를 보여준다', function () {
+  var el = PM.ui.upcomingStrip([upSchool('a', '가대', ['2026-10-26', '2026-10-31'])], { today: '2026-10-30' });
+  T.assert(el.textContent.indexOf('실기 기간 10/26~10/31') >= 0);
+});
+
+T.test('upcomingStrip: 세부 버튼은 onSelect에 학교 id를 전달한다', function () {
   var got = null;
   var el = PM.ui.upcomingStrip([upSchool('a', '가대', ['2026-11-01'])], { today: '2026-10-30', onSelect: function (id) { got = id; } });
-  el.querySelector('.upcoming-row').click();
+  el.querySelector('.upcoming-go').click();
   T.eq(got, 'a');
+});
+
+T.test('upcomingStrip: 기간 칩으로 범위를 바꾸고, 더 보기로 전부 펼친다', function () {
+  var schools = [];
+  for (var i = 0; i < 8; i++) schools.push(upSchool('s' + i, '학교' + i, ['2026-11-0' + (i % 9 + 1)]));
+  schools.push(upSchool('far', '먼학교', ['2026-11-20']));
+  var el = PM.ui.upcomingStrip(schools, { today: '2026-10-30', max: 3 });
+  T.eq(el.querySelectorAll('.upcoming-row').length, 3);
+  el.querySelector('.upcoming-more').click();
+  T.eq(el.querySelectorAll('.upcoming-row').length, 8);          // 14일 이내 8건(11/20은 21일 뒤)
+  el.querySelector('.upcoming-chip[data-days="30"]').click();
+  T.eq(el.querySelectorAll('.upcoming-row').length, 3);          // 칩 변경 시 접힘으로 초기화
+  el.querySelector('.upcoming-more').click();
+  T.eq(el.querySelectorAll('.upcoming-row').length, 9);          // 30일이면 먼학교 포함
+  el.querySelector('.upcoming-chip[data-days="7"]').click();
+  T.assert(el.querySelectorAll('.upcoming-row').length <= 8);
 });

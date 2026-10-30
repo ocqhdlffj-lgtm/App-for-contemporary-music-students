@@ -159,5 +159,15 @@ nav.tabs button.active { color: var(--accent); border-bottom-color: var(--accent
 .cmp-table thead th { background: #f8f9fa; white-space: nowrap; }
 .cmp-name { background: none; border: none; font-weight: 700; font-size: 13px; cursor: pointer; color: var(--accent); padding: 0; }
 .upcoming { border: 1px solid var(--border, #d0d7e2); border-radius: 8px; padding: 8px 10px; margin: 6px 0 10px; }
-.upcoming-title { font-size: 12px; font-weight: 600; margin-bottom: 4px; }
-.upcoming-row { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 4px 0; font-size: 13px; cursor: pointer; color: inherit; }
+.upcoming-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 8px; }
+.upcoming-title { font-size: 12px; font-weight: 600; }
+.upcoming-chips { display: flex; gap: 4px; }
+.upcoming-chip { font-size: 11px; padding: 2px 8px; border: 1px solid var(--border, #d0d7e2); border-radius: 999px; background: none; color: inherit; cursor: pointer; }
+.upcoming-chip.active { background: var(--accent, #2563eb); color: #fff; border-color: transparent; }
+.upcoming-item { border-top: 1px solid var(--border, #e5e9f0); }
+.upcoming-row { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 6px 0; font-size: 13px; cursor: pointer; color: inherit; }
+.upcoming-row .badge { margin-left: 6px; }
+.upcoming-detail { padding: 2px 0 8px 8px; font-size: 12px; }
+.upcoming-line { display: flex; gap: 8px; padding: 1px 0; }
+.upcoming-key { flex: 0 0 56px; color: var(--muted, #667); }
+.upcoming-go, .upcoming-more { margin-top: 4px; font-size: 12px; padding: 4px 10px; border: 1px solid var(--border, #d0d7e2); border-radius: 6px; background: none; color: inherit; cursor: pointer; }

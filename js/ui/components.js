@@ -139,36 +139,125 @@
       (s.tracks || []).forEach(function (t) {
         var list = (t.schedule && Array.isArray(t.schedule.practical)) ? t.schedule.practical : [];
         var valid = list.filter(function (d) { return /^\d{4}-\d{2}-\d{2}$/.test(d); });
+        var windowText = null;
         // formatDates와 같은 규칙: 정확히 2개면 시작~끝 기간. 기간 중이면 오늘, 아직이면 시작일을 쓴다.
         if (valid.length === 2 && list.length === 2) {
           var start = valid[0] < valid[1] ? valid[0] : valid[1];
           var end = valid[0] < valid[1] ? valid[1] : valid[0];
+          windowText = start.slice(5).replace("-", "/") + "~" + end.slice(5).replace("-", "/");
           valid = end < today ? [] : [start < today ? today : start];
         }
         valid.forEach(function (d) {
           var diff = dayDiff(today, d);
-          if (diff >= 0 && diff <= days) rows.push({ date: d, diff: diff, schoolId: s.id, schoolName: s.name, trackName: t.name });
+          if (diff >= 0 && diff <= days) rows.push({ date: d, diff: diff, school: s, track: t, schoolId: s.id, schoolName: s.name, trackName: t.name, window: windowText });
         });
       });
     });
     rows.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.schoolName < b.schoolName ? -1 : 1); });
     return rows;
   }
+  // 실기고사 한 건의 세부 정보(전형 확인 수준·실기 방식·반영비율·수능최저·발표일)를 줄 단위로 만든다.
+  // 값이 없으면 "미확인"이라고 적고, 없는 값을 지어내지 않는다.
+  function practicalDetailLines(r) {
+    var t = r.track || {};
+    var p = t.practical || {};
+    var lines = [];
+
+    var way = [];
+    if (p.songCount != null) way.push(p.songCount + '곡');
+    if (p.songType) way.push(p.songType);
+    if (p.durationMin != null) way.push(p.durationMin + '분 이내');
+    if (p.accompaniment) way.push(p.accompaniment);
+    lines.push(['실기 방식', way.length ? way.join(' · ') : '요강 상세 미확인(원문 확인)']);
+
+    var ratioKeys = t.ratio ? Object.keys(t.ratio).filter(function (k) { return t.ratio[k]; }) : [];
+    lines.push(['반영비율', ratioKeys.length
+      ? ratioKeys.map(function (k) { return k + ' ' + t.ratio[k] + '%'; }).join(' · ') : '미확인']);
+
+    lines.push(['수능최저', ('minCsat' in t) ? (t.minCsat === null ? '없음' : String(t.minCsat)) : '미확인']);
+
+    var sch = t.schedule || {};
+    var when = [];
+    if (r.window) when.push('실기 기간 ' + r.window);
+    if (sch.announce) when.push('합격자 발표 ' + sch.announce);
+    if (when.length) lines.push(['일정', when.join(' · ')]);
+
+    lines.push(['지역', (r.school.region || '') + (r.school.type ? ' · ' + r.school.type : '')]);
+    return lines;
+  }
+
+  // days: 7/14/30 중 고를 수 있고, max개까지만 먼저 보이며 "더 보기"로 모두 펼친다.
+  // 각 줄을 누르면 세부 정보가 열리고, 거기서 학교 상세로 이동한다.
   function upcomingStrip(schools, opts) {
     var o = opts || {};
-    var rows = upcomingPractical(schools, o);
-    if (!rows.length) return null;
+    var state = { days: o.days || 14, all: false };
     var max = o.max || 6;
     var box = el('div', 'upcoming');
-    box.appendChild(el('div', 'upcoming-title', '다가오는 실기고사 (' + (o.days || 14) + '일 이내)'));
-    rows.slice(0, max).forEach(function (r) {
-      var b = el('button', 'upcoming-row',
-        r.date.slice(5).replace('-', '/') + (r.diff === 0 ? ' (오늘)' : ' (D-' + r.diff + ')') + ' ' + r.schoolName + ' · ' + r.trackName);
-      b.type = 'button';
-      b.addEventListener('click', function () { if (o.onSelect) o.onSelect(r.schoolId); });
-      box.appendChild(b);
-    });
-    if (rows.length > max) box.appendChild(el('div', 'muted', '외 ' + (rows.length - max) + '건'));
+
+    function paint() {
+      box.textContent = '';
+      var rows = upcomingPractical(schools, { today: o.today, days: state.days });
+
+      var head = el('div', 'upcoming-head');
+      head.appendChild(el('div', 'upcoming-title', '다가오는 실기고사'));
+      var chips = el('div', 'upcoming-chips');
+      [7, 14, 30].forEach(function (d) {
+        var c = el('button', 'upcoming-chip' + (d === state.days ? ' active' : ''), d + '일');
+        c.type = 'button';
+        c.setAttribute('data-days', String(d));
+        c.addEventListener('click', function () { state.days = d; state.all = false; paint(); });
+        chips.appendChild(c);
+      });
+      head.appendChild(chips);
+      box.appendChild(head);
+
+      if (!rows.length) {
+        box.appendChild(el('div', 'muted', state.days + '일 안에 실기고사 일정이 확인된 전형이 없습니다.'));
+        return;
+      }
+
+      (state.all ? rows : rows.slice(0, max)).forEach(function (r) {
+        var item = el('div', 'upcoming-item');
+        var b = el('button', 'upcoming-row',
+          r.date.slice(5).replace('-', '/') + (r.diff === 0 ? ' (오늘)' : ' (D-' + r.diff + ')') + ' ' + r.schoolName + ' · ' + r.trackName);
+        b.type = 'button';
+        b.setAttribute('aria-expanded', 'false');
+        var level = (r.track.verification && r.track.verification.level) || '미확인';
+        b.appendChild(badge(level, 'level-' + level));
+
+        var detail = el('div', 'upcoming-detail');
+        detail.hidden = true;
+        practicalDetailLines(r).forEach(function (kv) {
+          var line = el('div', 'upcoming-line');
+          line.appendChild(el('span', 'upcoming-key', kv[0]));
+          line.appendChild(el('span', null, kv[1]));
+          detail.appendChild(line);
+        });
+        var go = el('button', 'upcoming-go', '학교 상세 보기');
+        go.type = 'button';
+        go.addEventListener('click', function () { if (o.onSelect) o.onSelect(r.schoolId); });
+        detail.appendChild(go);
+
+        b.addEventListener('click', function () {
+          detail.hidden = !detail.hidden;
+          b.setAttribute('aria-expanded', detail.hidden ? 'false' : 'true');
+        });
+        item.appendChild(b);
+        item.appendChild(detail);
+        box.appendChild(item);
+      });
+
+      if (!state.all && rows.length > max) {
+        var more = el('button', 'upcoming-more', '외 ' + (rows.length - max) + '건 더 보기');
+        more.type = 'button';
+        more.addEventListener('click', function () { state.all = true; paint(); });
+        box.appendChild(more);
+      }
+    }
+
+    // 처음 그릴 때 아무것도 없으면 null을 돌려줘서 호출 쪽이 영역 자체를 만들지 않게 한다.
+    if (!upcomingPractical(schools, { today: o.today, days: 30 }).length) return null;
+    paint();
     return box;
   }
 
