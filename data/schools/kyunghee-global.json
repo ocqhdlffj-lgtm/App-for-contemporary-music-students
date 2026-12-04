@@ -75,6 +75,33 @@
         "checkedAt": "2026-09-16",
         "source": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260513065257380_2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EC%B5%9C%EC%A2%85.pdf"
       }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "나군 수능위주(일반전형)",
+      "majors": [],
+      "quota": {
+        "PostModern음악학과": 2
+      },
+      "schedule": {
+        "apply": ["2027-01-05", "2027-01-07"],
+        "practical": [],
+        "announce": "2027-02-05"
+      },
+      "ratio": {
+        "수능": 100,
+        "실기": 0
+      },
+      "practical": {
+        "notes": "2027학년도 정시 나군 수능위주 일반전형. 원서접수 1월 5일 10:00~1월 7일 18:00, 최초 합격 발표 2월 5일 18:00(정시요강 일정표 p.19 교차 확인). 별도 실기고사 없음. 계획 인원 2명은 수시 이월 후 달라질 수 있어 입학처 최종 인원을 확인할 것."
+      },
+      "competition": [{ "year": 2026, "major": "PostModern음악학과", "ratio": 25.5 }],
+      "verification": {
+        "level": "부분확인",
+        "checkedAt": "2026-12-04",
+        "source": "https://iphak.khu.ac.kr/detail.do?board_seq=19434&menuurl=rOjsbGuR5i0fqsax24xcPQ%3D%3D&pageNo=1"
+      }
     }
   ],
   "prepPoints": [

@@ -2,7 +2,7 @@
 // 정본은 data/schools/*.json 입니다.
 window.PM = window.PM || {};
 window.PM.SNAPSHOT = {
-  "dataVersion": "2026-10-19",
+  "dataVersion": "2026-12-04",
   "schools": [
 {
   "id": "anyang-univ",
@@ -167,6 +167,36 @@ window.PM.SNAPSHOT = {
         "level": "확인됨",
         "checkedAt": "2026-09-16",
         "source": "https://ipsi.bscu.ac.kr/pdfView/ipsi/getDownload.do?pdfSeq=160&type=pdf"
+      }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "정시 1차 일반전형 (시행계획)",
+      "majors": [],
+      "quota": {
+        "실용음악학과": 1
+      },
+      "schedule": {
+        "apply": [
+          "2027-01-04",
+          "2027-01-20"
+        ],
+        "practical": null,
+        "announce": "2027-02-05"
+      },
+      "ratio": {
+        "학생부": 40,
+        "실기": 60
+      },
+      "practical": {
+        "notes": "2027학년도 입학전형 시행계획 기준 일반전형 1명, 학생부 40%·실기 60%. 실기고사일 및 곡·반주 조건은 최종 요강 확인 필요. 입학관리처는 12월 중순 정시 모집요강 게시 예정이라고 안내했다. 수시 미충원 인원에 따라 모집인원이 달라질 수 있다."
+      },
+      "competition": [],
+      "verification": {
+        "level": "부분확인",
+        "checkedAt": "2026-12-04",
+        "source": "https://www.bscu.ac.kr/sites/ipsi/file/2027_guide.pdf"
       }
     }
   ],
@@ -4816,6 +4846,33 @@ window.PM.SNAPSHOT = {
         "checkedAt": "2026-09-16",
         "source": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260513065257380_2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EC%B5%9C%EC%A2%85.pdf"
       }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "나군 수능위주(일반전형)",
+      "majors": [],
+      "quota": {
+        "PostModern음악학과": 2
+      },
+      "schedule": {
+        "apply": ["2027-01-05", "2027-01-07"],
+        "practical": [],
+        "announce": "2027-02-05"
+      },
+      "ratio": {
+        "수능": 100,
+        "실기": 0
+      },
+      "practical": {
+        "notes": "2027학년도 정시 나군 수능위주 일반전형. 원서접수 1월 5일 10:00~1월 7일 18:00, 최초 합격 발표 2월 5일 18:00(정시요강 일정표 p.19 교차 확인). 별도 실기고사 없음. 계획 인원 2명은 수시 이월 후 달라질 수 있어 입학처 최종 인원을 확인할 것."
+      },
+      "competition": [{ "year": 2026, "major": "PostModern음악학과", "ratio": 25.5 }],
+      "verification": {
+        "level": "부분확인",
+        "checkedAt": "2026-12-04",
+        "source": "https://iphak.khu.ac.kr/detail.do?board_seq=19434&menuurl=rOjsbGuR5i0fqsax24xcPQ%3D%3D&pageNo=1"
+      }
     }
   ],
   "prepPoints": [
@@ -7297,6 +7354,7 @@ window.PM.SNAPSHOT = {
     }
   ],
   "prepPoints": [
+    "2027학년도 정시 모집요강의 가·다군 모집단위 표에 실용음악학과가 기재되어 있지 않습니다. 모집 여부는 입학처의 변경 및 추가모집 공지를 확인하세요. https://www.u1.ac.kr/_res/u1/ipsi/etc/u1_ipsi_jungsi_2027.pdf",
     "⚠️ phantom-record 의심(폐지 추정): 유원대학교 공식 '2027학년도 대학입학전형계획' PDF(www.u1.ac.kr/ipsi/data/plan.do?mode=download&articleNo=20344&attachNo=1227) 2페이지 '전형유형별 모집인원' 표는 영동캠퍼스·아산캠퍼스 전 모집단위(정원내·정원외 포함, 계 875명)를 캠퍼스별로 빠짐없이 나열하고 있으나, 실용음악학과·방송연예학과 등 음악 관련 학과는 어디에도 없음. 아산캠퍼스에는 미래자동차학과, 드론로봇응용학과, AI소프트웨어학과, 미디어콘텐츠학과, 뷰티케어학과, 경찰·소방행정학부, 국방인재개발학과, 유아교육과, 초등/중등특수교육과, 작업치료학과, 문화복지융합학과, 미래라이프융합학부, 창의설계학부, 한국어학과, 뷰티산업학과, 반도체융합학과, AI모빌리티학과, 문화복지학과만 등재됨.",
     "학과 자체는 과거 실재했던 것으로 보임 — 학과 전용 홈페이지(behappy.u1.ac.kr, 페이지 제목 '유원대학교 | 실용음악과(방송연예학과)', 아산캠퍼스 소속)가 남아있으나 게시판 최신 글이 2018-01-11('2018 쏘스뮤직 전국 투어 오디션')이고 나머지 게시물도 2017년 작성 — 최소 2018학년도 이후 장기간 실질적으로 운영·업데이트가 중단된 것으로 추정됨. 즉 안양대(anyang-univ)·극동대(kdu)처럼 '표에서 최근에 빠짐'이 아니라 훨씬 이전(2018년 전후)에 사실상 폐지·모집중단된 것으로 보이는 사례.",
     "입학처 '전형일정 및 모집단위'(ipsi.u1.ac.kr/ipsi/foreigner/recruitment.do)에서도 실용음악학과/방송연예학과 명시 없음. 대학입학전형계획 원문은 캠퍼스 확정 근거로도 사용함 — 실용음악(구 방송연예)학과는 아산캠퍼스(충남 아산시 음봉면) 소속이었음이 학과 홈페이지로 확인되어, 기존 region '충남' 표기는 정확함(영동캠퍼스=충북과 혼동 없음).",

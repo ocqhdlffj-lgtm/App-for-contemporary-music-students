@@ -35,6 +35,36 @@
         "checkedAt": "2026-09-16",
         "source": "https://ipsi.bscu.ac.kr/pdfView/ipsi/getDownload.do?pdfSeq=160&type=pdf"
       }
+    },
+    {
+      "id": "jeongsi",
+      "season": "정시",
+      "name": "정시 1차 일반전형 (시행계획)",
+      "majors": [],
+      "quota": {
+        "실용음악학과": 1
+      },
+      "schedule": {
+        "apply": [
+          "2027-01-04",
+          "2027-01-20"
+        ],
+        "practical": null,
+        "announce": "2027-02-05"
+      },
+      "ratio": {
+        "학생부": 40,
+        "실기": 60
+      },
+      "practical": {
+        "notes": "2027학년도 입학전형 시행계획 기준 일반전형 1명, 학생부 40%·실기 60%. 실기고사일 및 곡·반주 조건은 최종 요강 확인 필요. 입학관리처는 12월 중순 정시 모집요강 게시 예정이라고 안내했다. 수시 미충원 인원에 따라 모집인원이 달라질 수 있다."
+      },
+      "competition": [],
+      "verification": {
+        "level": "부분확인",
+        "checkedAt": "2026-12-04",
+        "source": "https://www.bscu.ac.kr/sites/ipsi/file/2027_guide.pdf"
+      }
     }
   ],
   "prepPoints": [
