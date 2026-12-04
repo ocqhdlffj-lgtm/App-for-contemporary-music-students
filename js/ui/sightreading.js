@@ -149,6 +149,54 @@
       bars: ["Dmaj7","B7","Em7","A7","Dmaj7","B7","Em7 · A7","Dmaj7"],
       note: "7마디부터는 코드가 2박마다 바뀝니다. B7의 D#이 다음 Em7의 E로 해결되는 것을 들어 보세요.",
       source: {"label":"McClimon (2017) · ii–V Space","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
+    },
+    {
+      tag: "팝 · Axis 순환의 단조 도미넌트",
+      bars: ["Dm","Bb","F","A7","Dm","Bb","F","A7"],
+      note: "Dm–Bb–F 뒤에 C 대신 A7을 읽으세요. A7의 C#이 다음 Dm의 D로 향합니다.",
+      source: {"label":"Richards (2017) [6] · 예제 1","url":"https://www.mtosmt.org/issues/mto.17.23.3/mto.17.23.3.richards.php"}
+    },
+    {
+      tag: "팝 · Axis 순환의 감화음 대체",
+      bars: ["Em","C","G","D","Em","C","G","D#dim"],
+      note: "4마디의 D가 8마디에서 D#dim으로 바뀝니다. D#–F#–A를 치고 다음 회차의 Em으로 돌아가세요.",
+      source: {"label":"Richards (2017) [6] · 감화음 대체","url":"https://www.mtosmt.org/issues/mto.17.23.3/mto.17.23.3.richards.php"}
+    },
+    {
+      tag: "팝 · 으뜸화음의 제2전위",
+      bars: ["D/A","G","D/A","G","D/A","G","A7","D"],
+      note: "D/A에서는 베이스 A를, 마지막 D에서는 베이스 D를 연주해 두 위치의 안정감을 비교하세요.",
+      source: {"label":"Spicer (2017) [7] · 예제 3a","url":"https://www.mtosmt.org/issues/mto.17.23.2/mto.17.23.2.spicer.php"}
+    },
+    {
+      tag: "팝 · 구절 중간에만 나오는 으뜸화음",
+      bars: ["F","G","C","Am","F","G","C","Am"],
+      note: "C는 3마디와 7마디에서만 나옵니다. 네 마디마다 F에서 새 구절을 시작하고 C에서 박을 끊지 마세요.",
+      source: {"label":"Spicer (2017) [1] · 약한 으뜸화음","url":"https://www.mtosmt.org/issues/mto.17.23.2/mto.17.23.2.spicer.php"}
+    },
+    {
+      tag: "재즈 · SLIDE₇ 공통음 연결",
+      bars: ["Bbmaj7","Bm7","E7","Amaj7","Amaj7","Bm7","E7","Amaj7"],
+      note: "첫 두 마디는 루트와 5도가 반음씩 올라가고, D와 A는 각각 Bm7의 단3도와 단7도로 남습니다.",
+      source: {"label":"McClimon (2017) [2.6] · 그림 13","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
+    },
+    {
+      tag: "재즈 · 종지를 건너뛰는 온음 하행",
+      bars: ["Cmaj7","F#m7b5","B7","Em7","A7","Dm7","G7","Cmaj7"],
+      note: "B7 뒤에서 E장조 대신 Em7로, A7 뒤에서 D장조 대신 Dm7로 들어가 다음 ii–V를 이어 가세요.",
+      source: {"label":"McClimon (2017) [2.8–2.9] · 그림 14","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
+    },
+    {
+      tag: "재즈 · ii–V 묶음 전체를 대리",
+      bars: ["Em7","A7","Dmaj7","Dmaj7","Bbm7","Eb7","Dmaj7","Dmaj7"],
+      note: "앞의 Em7–A7과 뒤의 Bbm7–Eb7을 비교하세요. 두 번째 묶음은 두 루트를 트라이톤 이동해도 D로 해결됩니다.",
+      source: {"label":"McClimon (2017) [2.4] · 그림 12","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
+    },
+    {
+      tag: "재즈 · 같은 으뜸음, 장7화음과 단장7화음",
+      bars: ["Gm7","C7","Fmaj7","Fmaj7","Gm7b5","C7(b9)","Fm(maj7)","Fm(maj7)"],
+      note: "두 종지의 도착음은 F입니다. Fmaj7의 A와 Fm(maj7)의 Ab를 구분하고 장7도 E는 유지하세요.",
+      source: {"label":"McClimon (2017) [3.3–3.4] · 그림 15–16","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
     }
   ];
 
@@ -204,7 +252,7 @@
     wrap.appendChild(el('div', 'sr-howto',
       '연습법 — 정한 템포(♩=80부터)로 한 번에 끝까지 짚고, 막히면 처음부터 다시. 12키로 옮겨 치는 것까지 되면 실전 대응력이 붙습니다. 슬래시 코드(예: G/B)는 베이스음을 먼저 짚고 위에 코드를 얹으세요.'));
 
-    wrap.appendChild(el('p', 'muted', "가운뎃점(·)으로 나뉜 마디는 코드당 2박입니다. 논문 링크가 붙은 15문제는 각 연구에서 설명한 화성 구조를 응용해 만든 연습곡입니다."));
+    wrap.appendChild(el('p', 'muted', "가운뎃점(·)으로 나뉜 마디는 코드당 2박입니다. 논문 링크가 붙은 문제는 각 연구에서 설명한 화성 구조를 응용해 만든 연습곡입니다."));
 
     SHEETS.forEach(function (data, i) { wrap.appendChild(sheet(i + 1, data)); });
 
