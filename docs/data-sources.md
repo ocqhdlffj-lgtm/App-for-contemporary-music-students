@@ -301,3 +301,6 @@
 | 2026-12-04 | 백석문화대학교 (baekseok-culture) | 정시 1차 시행계획 기준 일반전형 1명·학생부 40%·실기 60%. 최종 실기일 및 조건 대기. | https://www.bscu.ac.kr/sites/ipsi/file/2027_guide.pdf ; 입학처 12월 중순 게시 안내: https://ipsi.bscu.ac.kr/ipsi/3003/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjQ4NyUyRjM0NjU0JTJGYXJ0Y2xWaWV3LmRvJTNG |
 | 2026-12-04 | 경희대학교 (kyunghee-global) | 정시 접수 1.5~1.7(18시 마감), 최초 발표 2.5(18시). 일정은 정시요강 p.19 전재본으로 교차 확인. 2026학년도 나군 경쟁률 25.5:1(2명/51명)은 어디가 공개 결과. | https://ipsi.aljal.kr/univ/kyunghee/2027/jeongsi ; https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000066 |
 | 2026-12-04 | 유원대학교 (yuwon) | 2027학년도 정시 가·다군 공식 모집단위 표에 실용음악학과 미기재. 정시 트랙 추가 보류. | https://www.u1.ac.kr/_res/u1/ipsi/etc/u1_ipsi_jungsi_2027.pdf#page=3 |
+| 2026-12-05 | 백석대학교 (baekseok-univ) | 정시 일반·특성화고교 실용음악 최초 합격 발표 2.5 17시 이후로 정정. 1.11은 고사 공지일. 접수 시각·등록·수험표·신분증·MR 준비 안내 보강(p.4, p.19~20, p.26). | https://ipsi.bu.ac.kr/files/ipsi/content/202608/4f9035b8c3ead7db57d11663c119c856.pdf |
+| 2026-12-05 | 경희대학교 (kyunghee-global) | 정시 예술·체육 수능 영역 반영 국어 60%·탐구 40%, 영어·한국사는 별도 환산 기준 적용. | https://ipsi.aljal.kr/univ/kyunghee/2027/jeongsi |
+| 2026-12-05 | 백석문화대학교 (baekseok-culture) | 입학처의 12월 중순 정시 모집요강 게시 예정 답변을 확인. 시행계획 기준 부분확인 유지. | https://ipsi.bscu.ac.kr/ipsi/3003/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjQ4NyUyRjM0NjU0JTJGYXJ0Y2xWaWV3LmRvJTNG |
