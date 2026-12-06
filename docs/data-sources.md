@@ -304,3 +304,5 @@
 | 2026-12-05 | 백석대학교 (baekseok-univ) | 정시 일반·특성화고교 실용음악 최초 합격 발표 2.5 17시 이후로 정정. 1.11은 고사 공지일. 접수 시각·등록·수험표·신분증·MR 준비 안내 보강(p.4, p.19~20, p.26). | https://ipsi.bu.ac.kr/files/ipsi/content/202608/4f9035b8c3ead7db57d11663c119c856.pdf |
 | 2026-12-05 | 경희대학교 (kyunghee-global) | 정시 예술·체육 수능 영역 반영 국어 60%·탐구 40%, 영어·한국사는 별도 환산 기준 적용. | https://ipsi.aljal.kr/univ/kyunghee/2027/jeongsi |
 | 2026-12-05 | 백석문화대학교 (baekseok-culture) | 입학처의 12월 중순 정시 모집요강 게시 예정 답변을 확인. 시행계획 기준 부분확인 유지. | https://ipsi.bscu.ac.kr/ipsi/3003/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjQ4NyUyRjM0NjU0JTJGYXJ0Y2xWaWV3LmRvJTNG |
+| 2026-12-06 | 백석문화대학교 (baekseok-culture) | 정시 모집요강 PDF p.2·3·5·7과 입학처 일정표 대조. 일반전형 1명, 학생부 40%·실기 60%, 실기 1.28, 고사 시간·장소 1.26 15시 조회. | https://ipsi.bscu.ac.kr/ipsi/2992/subview.do ; https://ipsi.kcce.or.kr/file/plan_pds/2027/2026_73130000_1784516396423.pdf |
+| 2026-12-06 | 경희대학교 (kyunghee-global) | 입학처 정시 모집요강 PDF p.15·17·30 대조. PostModern음악학과 나군 일반전형 2명, 수능 100%, 실기 없음 확인. | https://iphak.khu.ac.kr/detail.do?board_seq=19434&menuurl=rOjsbGuR5i0fqsax24xcPQ%3D%3D |

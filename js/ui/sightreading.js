@@ -31,9 +31,9 @@
       note: '2마디 Fm(동주 단조에서 빌려온 코드)에서 순간적으로 어두워졌다가 3마디에서 바로 장조로 복귀. 7마디 B♭(♭VII)도 같은 원리. 두 코드의 손 모양을 F·B♭ 메이저와 구분해 따로 연습.'
     },
     {
-      tag: '하행 스케일형 · 완전종지',
+      tag: '하행 순차진행 · 으뜸화음으로 마무리',
       bars: ['Cmaj7', 'Am7', 'Dm7', 'G7', 'Fmaj7', 'Em7', 'Dm7', 'Cmaj7'],
-      note: '1~4마디(I-vi-ii-V)와 5~8마디(IV-iii-ii-I)가 한 계단씩 내려오는 대칭 구조. 8마디에서 Cmaj7로 완전히 종지되므로 진행이 어디서 끝나는지 몸으로 익히기 좋음.'
+      note: '1~4마디(I-vi-ii-V)와 5~8마디(IV-iii-ii-I)가 한 계단씩 내려오는 대칭 구조. 마지막 Dm7–Cmaj7(ii–I)에서 으뜸화음으로 돌아오므로 진행이 어디서 끝나는지 몸으로 익히기 좋음.'
     },
     {
       tag: '5도권 순환 · 완전종지',
@@ -129,7 +129,7 @@
     {
       tag: "재즈 · 반음 하행 ii–V 연쇄",
       bars: ["Am7 · D7","Abm7 · Db7","Gm7 · C7","Gbm7 · B7","Fm7 · Bb7","Ebmaj7","Fm7 · Bb7","Ebmaj7"],
-      note: "가운뎃점 양쪽 코드는 각 2박입니다. ii–V의 시작음이 A에서 F까지 반음씩 내려갑니다.",
+      note: "코드가 두 개면 각각 2박씩 연주하세요. ii–V의 시작음이 A에서 F까지 반음씩 내려갑니다.",
       source: {"label":"McClimon (2017) · ii–V Space","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
     },
     {
@@ -147,14 +147,14 @@
     {
       tag: "재즈 · VI7–ii–V 턴어라운드",
       bars: ["Dmaj7","B7","Em7","A7","Dmaj7","B7","Em7 · A7","Dmaj7"],
-      note: "7마디부터는 코드가 2박마다 바뀝니다. B7의 D#이 다음 Em7의 E로 해결되는 것을 들어 보세요.",
+      note: "7마디에서만 코드를 2박씩 연주하세요. B7의 D#이 다음 Em7의 E로 해결되는 것을 들어 보세요.",
       source: {"label":"McClimon (2017) · ii–V Space","url":"https://mtosmt.org/issues/mto.17.23.1/mto.17.23.1.mcclimon.php"}
     },
     {
       tag: "팝 · Axis 순환의 단조 도미넌트",
       bars: ["Dm","Bb","F","A7","Dm","Bb","F","A7"],
       note: "Dm–Bb–F 뒤에 C 대신 A7을 읽으세요. A7의 C#이 다음 Dm의 D로 향합니다.",
-      source: {"label":"Richards (2017) [6] · 예제 1","url":"https://www.mtosmt.org/issues/mto.17.23.3/mto.17.23.3.richards.php"}
+      source: {"label":"Richards (2017) [6] · 도미넌트 대체","url":"https://www.mtosmt.org/issues/mto.17.23.3/mto.17.23.3.richards.php"}
     },
     {
       tag: "팝 · Axis 순환의 감화음 대체",
@@ -171,7 +171,7 @@
     {
       tag: "팝 · 구절 중간에만 나오는 으뜸화음",
       bars: ["F","G","C","Am","F","G","C","Am"],
-      note: "C는 3마디와 7마디에서만 나옵니다. 네 마디마다 F에서 새 구절을 시작하고 C에서 박을 끊지 마세요.",
+      note: "C는 각 4마디 구절의 3번째 마디에 나옵니다. C에 도착한 뒤 Am을 지나 다음 구절의 F로 이어지는 느낌을 들어 보세요.",
       source: {"label":"Spicer (2017) [1] · 약한 으뜸화음","url":"https://www.mtosmt.org/issues/mto.17.23.2/mto.17.23.2.spicer.php"}
     },
     {
@@ -202,11 +202,17 @@
 
   function measure(chordName) {
     var m = el('div', 'sr-measure');
-    m.appendChild(el('div', chordName.indexOf(' · ') >= 0 ? 'sr-chordname sr-chord-pair' : 'sr-chordname', chordName));
+    var chords = chordName.split(' · ');
+    var names = el('div', chords.length === 2 ? 'sr-chordname sr-chord-pair' : 'sr-chordname');
+    chords.forEach(function (name) { names.appendChild(el('span', null, name)); });
+    m.appendChild(names);
     var lines = el('div', 'sr-stafflines');
     for (var i = 0; i < 5; i++) lines.appendChild(el('i'));
     m.appendChild(lines);
-    m.appendChild(el('div', 'sr-rest', '\u{1D13B}'));
+    var beats = el('div', 'sr-beats');
+    beats.setAttribute('aria-hidden', 'true');
+    for (var beat = 0; beat < 4; beat++) beats.appendChild(el('span', 'sr-beat'));
+    m.appendChild(beats);
     return m;
   }
 
@@ -252,7 +258,7 @@
     wrap.appendChild(el('div', 'sr-howto',
       '연습법 — 정한 템포(♩=80부터)로 한 번에 끝까지 짚고, 막히면 처음부터 다시. 12키로 옮겨 치는 것까지 되면 실전 대응력이 붙습니다. 슬래시 코드(예: G/B)는 베이스음을 먼저 짚고 위에 코드를 얹으세요.'));
 
-    wrap.appendChild(el('p', 'muted', "가운뎃점(·)으로 나뉜 마디는 코드당 2박입니다. 논문 링크가 붙은 문제는 각 연구에서 설명한 화성 구조를 응용해 만든 연습곡입니다."));
+    wrap.appendChild(el('p', 'muted', "빗금 하나는 1박입니다. 코드가 하나면 4박 동안, 두 개면 왼쪽과 오른쪽 코드를 각각 2박 동안 연주하세요. 논문 링크가 붙은 문제는 각 연구에서 설명한 화성 구조를 응용해 만든 연습곡입니다."));
 
     SHEETS.forEach(function (data, i) { wrap.appendChild(sheet(i + 1, data)); });
 
