@@ -147,6 +147,7 @@ nav.tabs button.active { color: var(--accent); border-bottom-color: var(--accent
 }
 .sr-chord-pair { display: grid; grid-template-columns: repeat(2, 1fr); font-size: 10px; white-space: nowrap; }
 @media (max-width: 380px) { .sr-chordname:not(.sr-chord-pair) { font-size: 12px; } }
+@media (max-width: 340px) { .sr-chordname:not(.sr-chord-pair) { font-size: 11px; } }
 .sr-source { display: inline-block; font-size: 12px; overflow-wrap: anywhere; }
 .sr-beats {
   position: absolute; inset: 8px 0; display: grid;

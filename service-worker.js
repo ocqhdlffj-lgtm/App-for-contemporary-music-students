@@ -6,7 +6,7 @@
 // 고치지 않는 한 설치한 사용자는 코드 수정(필터 버그 수정 등)을 영영 못 받는
 // 문제가 있어 바꿨다(로컬에서 디스크에는 새 list.js가 있는데 서비스워커가 붙은
 // 브라우저는 옛 코드를 받는 것으로 재현 확인). 캐시 이름을 올려 옛 캐시를 버린다.
-var SHELL_CACHE = 'pm-shell-v5';
+var SHELL_CACHE = 'pm-shell-v6';
 var SHELL_FILES = [
   './',
   './index.html',
