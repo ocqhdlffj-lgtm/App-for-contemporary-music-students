@@ -306,3 +306,7 @@
 | 2026-12-05 | 백석문화대학교 (baekseok-culture) | 입학처의 12월 중순 정시 모집요강 게시 예정 답변을 확인. 시행계획 기준 부분확인 유지. | https://ipsi.bscu.ac.kr/ipsi/3003/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjQ4NyUyRjM0NjU0JTJGYXJ0Y2xWaWV3LmRvJTNG |
 | 2026-12-06 | 백석문화대학교 (baekseok-culture) | 정시 모집요강 PDF p.2·3·5·7과 입학처 일정표 대조. 일반전형 1명, 학생부 40%·실기 60%, 실기 1.28, 고사 시간·장소 1.26 15시 조회. | https://ipsi.bscu.ac.kr/ipsi/2992/subview.do ; https://ipsi.kcce.or.kr/file/plan_pds/2027/2026_73130000_1784516396423.pdf |
 | 2026-12-06 | 경희대학교 (kyunghee-global) | 입학처 정시 모집요강 PDF p.15·17·30 대조. PostModern음악학과 나군 일반전형 2명, 수능 100%, 실기 없음 확인. | https://iphak.khu.ac.kr/detail.do?board_seq=19434&menuurl=rOjsbGuR5i0fqsax24xcPQ%3D%3D |
+| 2026-12-09 | 예원예술대 | 공식 정시 PDF 14·15·19쪽. 다군 일반 1명 유지, 실기 1.26 예정·발표 1.28로 정정. | https://admission.yewon.ac.kr/main/filedown.php?menu=301&no=1752 |
+| 2026-12-09 | 중앙대 다빈치 | 공식 정시 PDF 17·44쪽. 이월 선발 및 실기 12.31 이후 공고, 실기형 공통 발표 2.3 14시. | https://admission.cau.ac.kr/file/pdfDown.pdf?ofn=cau2027.pdf&sfn=20260901055935966_c1b3b13829d64e208b27824d73e5eee2.pdf |
+| 2026-12-09 | 계명대 | 공식 정시 PDF 9~12쪽. 이월 시 수능 일반·실기 없음, 발표 2.2 이전. | https://www.gokmu.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4179&save_file_nm=notice_20261007173451_9263.pdf |
+| 2026-12-09 | 정화예술대 | 직전 연도 값을 2027 정시 참고 일정으로 교체. 입학처 원문 메뉴 준비 중. 고사일은 전공별 상이. | https://mudaero.com/ipsi/2027-jeonghwa-jungsi ; https://ipsi.jb.ac.kr/?m1=page&menu_id=48 |

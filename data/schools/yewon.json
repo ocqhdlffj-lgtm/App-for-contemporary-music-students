@@ -44,8 +44,8 @@
       "quota": { "실용음악": 1 },
       "schedule": {
         "apply": ["2027-01-04", "2027-01-07"],
-        "practical": ["2027-01-25", "2027-01-31"],
-        "announce": "2027-02-05"
+        "practical": ["2027-01-26"],
+        "announce": "2027-01-28"
       },
       "ratio": { "실기": 100 },
       "minCsat": null,
@@ -56,13 +56,13 @@
         "accompaniment": "반주자 동반 또는 MR 제출 가능(보컬·기악은 암보 연주/가창, 랩은 반주자 또는 MR 사용)",
         "durationMin": 5,
         "sheetMusicRequired": true,
-        "notes": "수시와 동일한 세부전공·실기 방식이 정시(다군)에도 적용되는 것으로 모집요강에 명시됨(실기 100%, 최저학력기준 없음). 세부 실기내용은 수시 일반전형과 동일 항목으로 기재되어 있음."
+        "notes": "정시 모집요강 14·15·19·22쪽 기준 다군 일반전형 1명, 실기 100%. 원서접수는 1월 7일 18:00 마감, 해당자 서류제출은 1월 13일까지. 다군 고사 예정일은 1월 26일이며, 경기드림캠퍼스에서 진행한다. 개인별 일정은 접수 마감 후 입학처 공지로 확인. 최초 합격 발표 1월 28일, 등록 2월 10~12일."
       },
       "competition": [],
       "verification": {
         "level": "확인됨",
-        "checkedAt": "2026-09-23",
-        "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=328&no=1376"
+        "checkedAt": "2026-12-09",
+        "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=301&no=1752"
       }
     }
   ],
