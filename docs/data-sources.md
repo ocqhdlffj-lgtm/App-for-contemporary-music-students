@@ -310,3 +310,4 @@
 | 2026-12-09 | 중앙대 다빈치 | 공식 정시 PDF 17·44쪽. 이월 선발 및 실기 12.31 이후 공고, 실기형 공통 발표 2.3 14시. | https://admission.cau.ac.kr/file/pdfDown.pdf?ofn=cau2027.pdf&sfn=20260901055935966_c1b3b13829d64e208b27824d73e5eee2.pdf |
 | 2026-12-09 | 계명대 | 공식 정시 PDF 9~12쪽. 이월 시 수능 일반·실기 없음, 발표 2.2 이전. | https://www.gokmu.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4179&save_file_nm=notice_20261007173451_9263.pdf |
 | 2026-12-09 | 정화예술대 | 직전 연도 값을 2027 정시 참고 일정으로 교체. 입학처 원문 메뉴 준비 중. 고사일은 전공별 상이. | https://mudaero.com/ipsi/2027-jeonghwa-jungsi ; https://ipsi.jb.ac.kr/?m1=page&menu_id=48 |
+| 2026-12-29 | 정화예술대 | 입시캘린더 공통 일정 및 서류 마감 확인. 전공별 일정은 참고용. | https://ipsi.jb.ac.kr/?m1=schedule%2Fcalendar_view&menu_id=50 ; https://mudaero.com/ipsi/2027-jeonghwa-jungsi |
