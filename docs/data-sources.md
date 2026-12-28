@@ -311,3 +311,4 @@
 | 2026-12-09 | 계명대 | 공식 정시 PDF 9~12쪽. 이월 시 수능 일반·실기 없음, 발표 2.2 이전. | https://www.gokmu.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4179&save_file_nm=notice_20261007173451_9263.pdf |
 | 2026-12-09 | 정화예술대 | 직전 연도 값을 2027 정시 참고 일정으로 교체. 입학처 원문 메뉴 준비 중. 고사일은 전공별 상이. | https://mudaero.com/ipsi/2027-jeonghwa-jungsi ; https://ipsi.jb.ac.kr/?m1=page&menu_id=48 |
 | 2026-12-29 | 정화예술대 | 입시캘린더 공통 일정 및 서류 마감 확인. 전공별 일정은 참고용. | https://ipsi.jb.ac.kr/?m1=schedule%2Fcalendar_view&menu_id=50 ; https://mudaero.com/ipsi/2027-jeonghwa-jungsi |
+| 2026-12-29 | 동덕여대 | 12월 14일 정시 실기 공지 반영. 보컬 1.18~21 및 1.24, 피아노 1.20~21, 드럼·베이스·기타 1.18~20. | https://ipsi.dongduk.ac.kr/ipsi/contents/admhelper-notice.do?id=92524&schM=view |
